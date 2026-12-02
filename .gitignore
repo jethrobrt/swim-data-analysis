@@ -1,0 +1,18 @@
+# Raw watch exports contain personal health data — never commit them
+*.fit
+*.FIT
+
+# Tool outputs
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
